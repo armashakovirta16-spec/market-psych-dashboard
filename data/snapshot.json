@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-11T10:46:46.002403+00:00",
+    "last_updated": "2026-12-12T10:53:00.823872+00:00",
     "data_sources": {
       "sp500_pe": "manual_fallback",
       "put_call_ratio": "scraped",
@@ -14,25 +14,25 @@
   },
   "finance": {
     "sector_returns_1m": {
-      "Tech (XLK)": -11.56,
-      "Financials (XLF)": -6.75,
-      "Energy (XLE)": -2.49,
-      "Healthcare (XLV)": -4.93,
-      "Utilities (XLU)": -2.15
+      "Tech (XLK)": -10.19,
+      "Financials (XLF)": -6.7,
+      "Energy (XLE)": -8.57,
+      "Healthcare (XLV)": -4.46,
+      "Utilities (XLU)": -4.57
     },
     "asset_class_returns_1m": {
-      "Equities (SPY)": -7.41,
-      "Bonds (AGG)": 0.62,
-      "Gold (GLD)": -7.4
+      "Equities (SPY)": -6.85,
+      "Bonds (AGG)": 1.38,
+      "Gold (GLD)": -3.97
     },
     "index_returns_1m": {
-      "S&P 500 (SPY)": -7.41,
-      "Nasdaq 100 (QQQ)": -8.37,
-      "Dow Jones (DIA)": -6.16,
-      "Russell 2000 (IWM)": -6.7
+      "S&P 500 (SPY)": -6.85,
+      "Nasdaq 100 (QQQ)": -6.92,
+      "Dow Jones (DIA)": -6.07,
+      "Russell 2000 (IWM)": -5.46
     },
     "sp500_pe": 28.52,
-    "yield_curve_10y_2y": 0.14
+    "yield_curve_10y_2y": 0.15
   },
   "economics": {
     "cpi_yoy": 3.73,
@@ -41,8 +41,8 @@
     "ism_pmi": 55.4
   },
   "psychology": {
-    "vix": 26.06,
-    "put_call_ratio": 0.83,
+    "vix": 23.25,
+    "put_call_ratio": 0.91,
     "aaii_sentiment": {
       "bullish": 41.5,
       "neutral": 22.6,
@@ -50,7 +50,7 @@
       "as_of": "2026-12-09"
     },
     "consumer_sentiment": 48.0,
-    "hy_oas": 3.65,
+    "hy_oas": 3.76,
     "news_sentiment": 0.11,
     "naaim_exposure": 84.02
   },
@@ -70,21 +70,21 @@
       -0.115,
       0.209
     ],
-    "baseline_score": -0.237,
-    "psychology_gap": 0.032,
-    "psychology_weight": 0.17,
+    "baseline_score": -0.236,
+    "psychology_gap": 0.031,
+    "psychology_weight": 0.172,
     "psychology_weight_range": [
       0.15,
       0.55
     ],
     "pillar_scores": {
-      "finance": -0.55,
+      "finance": -0.548,
       "economics": 0.18,
-      "psychology": -0.049
+      "psychology": -0.056
     },
     "pillar_components": {
       "finance": {
-        "yield_curve": -0.367,
+        "yield_curve": -0.362,
         "valuation": -0.282,
         "breadth": -1.0
       },
@@ -94,18 +94,18 @@
         "unemployment": 0.05
       },
       "psychology": {
-        "vix": -0.35,
-        "put_call": 0.267,
+        "vix": -0.2,
+        "put_call": 0.089,
         "aaii_spread": -0.007,
         "consumer_sentiment": -0.957,
-        "hy_oas": 0.196,
+        "hy_oas": 0.18,
         "news_sentiment": 0.224,
         "naaim_exposure": 0.282
       }
     },
     "narrative": [
-      "Regime read: Risk-Off (composite score -0.20 on a -1 to +1 scale, 11th percentile of all trading days since 1999). Finance conditions are cautious (-0.55), economic data is supportive (+0.18), and market psychology leans roughly balanced (-0.05), with the economy in an Expansion phase.",
-      "Finance: the yield curve is positively sloped (+0.14pp), the S&P 500 trades at 28.5x earnings against a ~16.5x historical average, and 0 of 5 tracked sectors are positive over the past month \u2014 the classical efficient-market / factor-based baseline this dashboard's behavioral overlay adjusts. Economics: ISM PMI is at 55.4 (expansion), CPI is running 3.7% YoY against a 3.88% Fed funds rate, and unemployment sits at 4.0%. ISM PMI at 55.4 shows expansion, with neither the yield curve nor unemployment flashing late-cycle strain. (standard business-cycle framing \u2014 sentiment reads differently depending on where the cycle stands.)",
+      "Regime read: Risk-Off (composite score -0.20 on a -1 to +1 scale, 11th percentile of all trading days since 1999). Finance conditions are cautious (-0.55), economic data is supportive (+0.18), and market psychology leans roughly balanced (-0.06), with the economy in an Expansion phase.",
+      "Finance: the yield curve is positively sloped (+0.15pp), the S&P 500 trades at 28.5x earnings against a ~16.5x historical average, and 0 of 5 tracked sectors are positive over the past month \u2014 the classical efficient-market / factor-based baseline this dashboard's behavioral overlay adjusts. Economics: ISM PMI is at 55.4 (expansion), CPI is running 3.7% YoY against a 3.88% Fed funds rate, and unemployment sits at 4.0%. ISM PMI at 55.4 shows expansion, with neither the yield curve nor unemployment flashing late-cycle strain. (standard business-cycle framing \u2014 sentiment reads differently depending on where the cycle stands.)",
       "Psychology isn't pulling the read away from fundamentals right now \u2014 the fundamentals-only baseline (-0.24) and the full psychology-adjusted composite (-0.20) are essentially the same. Psychology is calm enough that it's only weighted 17% of the final read (vs. a floor of 15% and a ceiling of 55% when conditions get extreme).",
       "No single extreme-positioning signal (herding, loss-aversion-driven hedging, overconfidence, or a Minsky-style extended-calm streak) is flashing right now \u2014 sentiment, hedging demand, and volatility all look within a normal range."
     ]
@@ -153,12 +153,12 @@
     {
       "name": "Broad equity risk-on / momentum continuation",
       "indicated": false,
-      "rationale": "Composite (-0.20), breadth, or psychology (-0.05) isn't clearly confirming a Risk-On trend worth chasing right now."
+      "rationale": "Composite (-0.20), breadth, or psychology (-0.06) isn't clearly confirming a Risk-On trend worth chasing right now."
     },
     {
       "name": "Quality / defensive rotation",
       "indicated": true,
-      "rationale": "Composite is cautious (-0.20) and/or valuations are stretched with fear-leaning psychology (-0.05) \u2014 a case for rotating toward quality and defensives."
+      "rationale": "Composite is cautious (-0.20) and/or valuations are stretched with fear-leaning psychology (-0.06) \u2014 a case for rotating toward quality and defensives."
     },
     {
       "name": "Barbell: quality equities + duration",
@@ -205,7 +205,7 @@
   "historical_analogues": [
     {
       "date": "2019-08-05",
-      "distance": 0.075,
+      "distance": 0.071,
       "finance_score": -0.488,
       "economics_score": 0.155,
       "psychology_score": -0.084,
@@ -215,7 +215,7 @@
     },
     {
       "date": "2019-08-06",
-      "distance": 0.076,
+      "distance": 0.079,
       "finance_score": -0.493,
       "economics_score": 0.155,
       "psychology_score": -0.005,
@@ -225,7 +225,7 @@
     },
     {
       "date": "2019-05-30",
-      "distance": 0.087,
+      "distance": 0.081,
       "finance_score": -0.479,
       "economics_score": 0.18,
       "psychology_score": -0.098,
