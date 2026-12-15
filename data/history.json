@@ -1746,6 +1746,28 @@
       "cpi_yoy": 3.73,
       "unemployment_rate": 4.0,
       "fed_funds_rate": 3.88
+    },
+    {
+      "date": "2026-12-15",
+      "composite_score": -0.213,
+      "psychology_weight": 0.196,
+      "pillar_scores": {
+        "finance": -0.55,
+        "economics": 0.18,
+        "psychology": -0.114
+      },
+      "vix": 24.61,
+      "sp500_pe": 28.52,
+      "ism_pmi": 55.4,
+      "put_call_ratio": 1.01,
+      "consumer_sentiment": 48.0,
+      "hy_oas": 3.8,
+      "news_sentiment": 0.06,
+      "naaim_exposure": 84.02,
+      "aaii_spread": 5.700000000000003,
+      "cpi_yoy": 3.73,
+      "unemployment_rate": 4.0,
+      "fed_funds_rate": 3.88
     }
   ]
 }

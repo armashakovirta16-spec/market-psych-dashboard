@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-12T10:53:00.823872+00:00",
+    "last_updated": "2026-12-15T15:15:45.778688+00:00",
     "data_sources": {
       "sp500_pe": "manual_fallback",
       "put_call_ratio": "scraped",
@@ -14,25 +14,25 @@
   },
   "finance": {
     "sector_returns_1m": {
-      "Tech (XLK)": -10.19,
-      "Financials (XLF)": -6.7,
-      "Energy (XLE)": -8.57,
-      "Healthcare (XLV)": -4.46,
-      "Utilities (XLU)": -4.57
+      "Tech (XLK)": -7.45,
+      "Financials (XLF)": -8.65,
+      "Energy (XLE)": -9.09,
+      "Healthcare (XLV)": -5.95,
+      "Utilities (XLU)": -4.16
     },
     "asset_class_returns_1m": {
-      "Equities (SPY)": -6.85,
-      "Bonds (AGG)": 1.38,
-      "Gold (GLD)": -3.97
+      "Equities (SPY)": -6.18,
+      "Bonds (AGG)": 1.71,
+      "Gold (GLD)": -4.07
     },
     "index_returns_1m": {
-      "S&P 500 (SPY)": -6.85,
-      "Nasdaq 100 (QQQ)": -6.92,
-      "Dow Jones (DIA)": -6.07,
-      "Russell 2000 (IWM)": -5.46
+      "S&P 500 (SPY)": -6.18,
+      "Nasdaq 100 (QQQ)": -4.66,
+      "Dow Jones (DIA)": -6.53,
+      "Russell 2000 (IWM)": -5.09
     },
     "sp500_pe": 28.52,
-    "yield_curve_10y_2y": 0.15
+    "yield_curve_10y_2y": 0.14
   },
   "economics": {
     "cpi_yoy": 3.73,
@@ -41,8 +41,8 @@
     "ism_pmi": 55.4
   },
   "psychology": {
-    "vix": 23.25,
-    "put_call_ratio": 0.91,
+    "vix": 24.61,
+    "put_call_ratio": 1.01,
     "aaii_sentiment": {
       "bullish": 41.5,
       "neutral": 22.6,
@@ -50,8 +50,8 @@
       "as_of": "2026-12-09"
     },
     "consumer_sentiment": 48.0,
-    "hy_oas": 3.76,
-    "news_sentiment": 0.11,
+    "hy_oas": 3.8,
+    "news_sentiment": 0.06,
     "naaim_exposure": 84.02
   },
   "cycle_stage": {
@@ -60,31 +60,31 @@
   },
   "composite": {
     "regime": "Risk-Off",
-    "score": -0.205,
+    "score": -0.213,
     "score_range": [
       -1,
       1
     ],
-    "percentile": 10.6,
+    "percentile": 9.9,
     "tilt_thresholds": [
       -0.115,
       0.209
     ],
-    "baseline_score": -0.236,
-    "psychology_gap": 0.031,
-    "psychology_weight": 0.172,
+    "baseline_score": -0.237,
+    "psychology_gap": 0.024,
+    "psychology_weight": 0.196,
     "psychology_weight_range": [
       0.15,
       0.55
     ],
     "pillar_scores": {
-      "finance": -0.548,
+      "finance": -0.55,
       "economics": 0.18,
-      "psychology": -0.056
+      "psychology": -0.114
     },
     "pillar_components": {
       "finance": {
-        "yield_curve": -0.362,
+        "yield_curve": -0.367,
         "valuation": -0.282,
         "breadth": -1.0
       },
@@ -94,19 +94,19 @@
         "unemployment": 0.05
       },
       "psychology": {
-        "vix": -0.2,
-        "put_call": 0.089,
+        "vix": -0.273,
+        "put_call": -0.133,
         "aaii_spread": -0.007,
         "consumer_sentiment": -0.957,
-        "hy_oas": 0.18,
-        "news_sentiment": 0.224,
+        "hy_oas": 0.175,
+        "news_sentiment": 0.113,
         "naaim_exposure": 0.282
       }
     },
     "narrative": [
-      "Regime read: Risk-Off (composite score -0.20 on a -1 to +1 scale, 11th percentile of all trading days since 1999). Finance conditions are cautious (-0.55), economic data is supportive (+0.18), and market psychology leans roughly balanced (-0.06), with the economy in an Expansion phase.",
-      "Finance: the yield curve is positively sloped (+0.15pp), the S&P 500 trades at 28.5x earnings against a ~16.5x historical average, and 0 of 5 tracked sectors are positive over the past month \u2014 the classical efficient-market / factor-based baseline this dashboard's behavioral overlay adjusts. Economics: ISM PMI is at 55.4 (expansion), CPI is running 3.7% YoY against a 3.88% Fed funds rate, and unemployment sits at 4.0%. ISM PMI at 55.4 shows expansion, with neither the yield curve nor unemployment flashing late-cycle strain. (standard business-cycle framing \u2014 sentiment reads differently depending on where the cycle stands.)",
-      "Psychology isn't pulling the read away from fundamentals right now \u2014 the fundamentals-only baseline (-0.24) and the full psychology-adjusted composite (-0.20) are essentially the same. Psychology is calm enough that it's only weighted 17% of the final read (vs. a floor of 15% and a ceiling of 55% when conditions get extreme).",
+      "Regime read: Risk-Off (composite score -0.21 on a -1 to +1 scale, 10th percentile of all trading days since 1999). Finance conditions are cautious (-0.55), economic data is supportive (+0.18), and market psychology leans roughly balanced (-0.11), with the economy in an Expansion phase.",
+      "Finance: the yield curve is positively sloped (+0.14pp), the S&P 500 trades at 28.5x earnings against a ~16.5x historical average, and 0 of 5 tracked sectors are positive over the past month \u2014 the classical efficient-market / factor-based baseline this dashboard's behavioral overlay adjusts. Economics: ISM PMI is at 55.4 (expansion), CPI is running 3.7% YoY against a 3.88% Fed funds rate, and unemployment sits at 4.0%. ISM PMI at 55.4 shows expansion, with neither the yield curve nor unemployment flashing late-cycle strain. (standard business-cycle framing \u2014 sentiment reads differently depending on where the cycle stands.)",
+      "Psychology isn't pulling the read away from fundamentals right now \u2014 the fundamentals-only baseline (-0.24) and the full psychology-adjusted composite (-0.21) are essentially the same. Psychology is calm enough that it's only weighted 20% of the final read (vs. a floor of 15% and a ceiling of 55% when conditions get extreme).",
       "No single extreme-positioning signal (herding, loss-aversion-driven hedging, overconfidence, or a Minsky-style extended-calm streak) is flashing right now \u2014 sentiment, hedging demand, and volatility all look within a normal range."
     ]
   },
@@ -115,11 +115,11 @@
     "asset_classes": {
       "Equities": {
         "tilt": "Underweight",
-        "rationale": "Composite regime is Risk-Off (-0.20)."
+        "rationale": "Composite regime is Risk-Off (-0.21)."
       },
       "Bonds": {
         "tilt": "Overweight",
-        "rationale": "Regime is Risk-Off (-0.20); flight-to-quality demand typically firms up."
+        "rationale": "Regime is Risk-Off (-0.21); flight-to-quality demand typically firms up."
       },
       "Gold": {
         "tilt": "Overweight",
@@ -129,23 +129,23 @@
     "sectors": {
       "Tech (XLK)": {
         "tilt": "Underweight",
-        "rationale": "Cyclical sector in a Risk-Off regime (-0.20)."
+        "rationale": "Cyclical sector in a Risk-Off regime (-0.21)."
       },
       "Financials (XLF)": {
         "tilt": "Underweight",
-        "rationale": "Cyclical sector in a Risk-Off regime (-0.20)."
+        "rationale": "Cyclical sector in a Risk-Off regime (-0.21)."
       },
       "Energy (XLE)": {
         "tilt": "Underweight",
-        "rationale": "Cyclical sector in a Risk-Off regime (-0.20)."
+        "rationale": "Cyclical sector in a Risk-Off regime (-0.21)."
       },
       "Healthcare (XLV)": {
         "tilt": "Overweight",
-        "rationale": "Defensive sector, and the regime is Risk-Off (-0.20)."
+        "rationale": "Defensive sector, and the regime is Risk-Off (-0.21)."
       },
       "Utilities (XLU)": {
         "tilt": "Overweight",
-        "rationale": "Defensive sector, and the regime is Risk-Off (-0.20)."
+        "rationale": "Defensive sector, and the regime is Risk-Off (-0.21)."
       }
     }
   },
@@ -153,12 +153,12 @@
     {
       "name": "Broad equity risk-on / momentum continuation",
       "indicated": false,
-      "rationale": "Composite (-0.20), breadth, or psychology (-0.06) isn't clearly confirming a Risk-On trend worth chasing right now."
+      "rationale": "Composite (-0.21), breadth, or psychology (-0.11) isn't clearly confirming a Risk-On trend worth chasing right now."
     },
     {
       "name": "Quality / defensive rotation",
       "indicated": true,
-      "rationale": "Composite is cautious (-0.20) and/or valuations are stretched with fear-leaning psychology (-0.06) \u2014 a case for rotating toward quality and defensives."
+      "rationale": "Composite is cautious (-0.21) and/or valuations are stretched with fear-leaning psychology (-0.11) \u2014 a case for rotating toward quality and defensives."
     },
     {
       "name": "Barbell: quality equities + duration",
@@ -178,7 +178,7 @@
     {
       "name": "Stay neutral on net exposure",
       "indicated": false,
-      "rationale": "The composite regime (-0.20) is directional enough that staying purely neutral isn't the best fit right now."
+      "rationale": "The composite regime (-0.21) is directional enough that staying purely neutral isn't the best fit right now."
     }
   ],
   "index_calls": {
@@ -186,26 +186,26 @@
     "indices": {
       "S&P 500 (SPY)": {
         "tilt": "Sell",
-        "rationale": "Composite regime is Risk-Off (-0.20). This index is the broad U.S. large-cap benchmark this whole dashboard is already built around."
+        "rationale": "Composite regime is Risk-Off (-0.21). This index is the broad U.S. large-cap benchmark this whole dashboard is already built around."
       },
       "Nasdaq 100 (QQQ)": {
         "tilt": "Sell",
-        "rationale": "Composite regime is Risk-Off (-0.20). This index is roughly half-weighted to mega-cap technology, so it tends to amplify both the composite regime and the Tech sector's own momentum."
+        "rationale": "Composite regime is Risk-Off (-0.21). This index is roughly half-weighted to mega-cap technology, so it tends to amplify both the composite regime and the Tech sector's own momentum."
       },
       "Dow Jones (DIA)": {
         "tilt": "Sell",
-        "rationale": "Composite regime is Risk-Off (-0.20). This index is a narrower basket of 30 blue-chip industrials and financials, historically less volatile than the broader market."
+        "rationale": "Composite regime is Risk-Off (-0.21). This index is a narrower basket of 30 blue-chip industrials and financials, historically less volatile than the broader market."
       },
       "Russell 2000 (IWM)": {
         "tilt": "Sell",
-        "rationale": "Composite regime is Risk-Off (-0.20). This index is small-cap and more sensitive to financing costs and the domestic cycle, so it tends to swing harder with both the regime and real interest rates."
+        "rationale": "Composite regime is Risk-Off (-0.21). This index is small-cap and more sensitive to financing costs and the domestic cycle, so it tends to swing harder with both the regime and real interest rates."
       }
     }
   },
   "historical_analogues": [
     {
       "date": "2019-08-05",
-      "distance": 0.071,
+      "distance": 0.073,
       "finance_score": -0.488,
       "economics_score": 0.155,
       "psychology_score": -0.084,
@@ -214,24 +214,24 @@
       "fwd_6m_return": 17.05
     },
     {
-      "date": "2019-08-06",
-      "distance": 0.079,
-      "finance_score": -0.493,
-      "economics_score": 0.155,
-      "psychology_score": -0.005,
-      "fwd_1m_return": 3.48,
-      "fwd_3m_return": 7.29,
-      "fwd_6m_return": 16.76
-    },
-    {
       "date": "2019-05-30",
-      "distance": 0.081,
+      "distance": 0.073,
       "finance_score": -0.479,
       "economics_score": 0.18,
       "psychology_score": -0.098,
       "fwd_1m_return": 5.52,
       "fwd_3m_return": 4.04,
       "fwd_6m_return": 13.63
+    },
+    {
+      "date": "2019-08-07",
+      "distance": 0.086,
+      "finance_score": -0.494,
+      "economics_score": 0.155,
+      "psychology_score": -0.174,
+      "fwd_1m_return": 3.5,
+      "fwd_3m_return": 7.11,
+      "fwd_6m_return": 17.09
     }
   ]
 }
