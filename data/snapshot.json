@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-16T09:25:40.990783+00:00",
+    "last_updated": "2026-12-17T01:42:24.305242+00:00",
     "data_sources": {
       "sp500_pe": "manual_fallback",
       "put_call_ratio": "scraped",
@@ -14,25 +14,25 @@
   },
   "finance": {
     "sector_returns_1m": {
-      "Tech (XLK)": -7.02,
-      "Financials (XLF)": -7.77,
-      "Energy (XLE)": -8.49,
+      "Tech (XLK)": -6.9,
+      "Financials (XLF)": -7.46,
+      "Energy (XLE)": -10.1,
       "Healthcare (XLV)": -5.05,
-      "Utilities (XLU)": -4.47
+      "Utilities (XLU)": -3.52
     },
     "asset_class_returns_1m": {
-      "Equities (SPY)": -5.75,
-      "Bonds (AGG)": 1.7,
-      "Gold (GLD)": -4.98
+      "Equities (SPY)": -5.99,
+      "Bonds (AGG)": 1.63,
+      "Gold (GLD)": -3.79
     },
     "index_returns_1m": {
-      "S&P 500 (SPY)": -5.75,
-      "Nasdaq 100 (QQQ)": -4.53,
-      "Dow Jones (DIA)": -5.78,
-      "Russell 2000 (IWM)": -4.4
+      "S&P 500 (SPY)": -5.99,
+      "Nasdaq 100 (QQQ)": -4.63,
+      "Dow Jones (DIA)": -5.76,
+      "Russell 2000 (IWM)": -4.25
     },
     "sp500_pe": 28.52,
-    "yield_curve_10y_2y": 0.14
+    "yield_curve_10y_2y": 0.17
   },
   "economics": {
     "cpi_yoy": 3.73,
@@ -41,7 +41,7 @@
     "ism_pmi": 55.4
   },
   "psychology": {
-    "vix": 24.29,
+    "vix": 23.77,
     "put_call_ratio": 1.04,
     "aaii_sentiment": {
       "bullish": 41.5,
@@ -50,7 +50,7 @@
       "as_of": "2026-12-09"
     },
     "consumer_sentiment": 48.0,
-    "hy_oas": 3.85,
+    "hy_oas": 3.91,
     "news_sentiment": 0.06,
     "naaim_exposure": 84.02
   },
@@ -60,31 +60,31 @@
   },
   "composite": {
     "regime": "Risk-Off",
-    "score": -0.214,
+    "score": -0.211,
     "score_range": [
       -1,
       1
     ],
-    "percentile": 9.8,
+    "percentile": 10.0,
     "tilt_thresholds": [
       -0.115,
       0.209
     ],
-    "baseline_score": -0.237,
+    "baseline_score": -0.234,
     "psychology_gap": 0.023,
-    "psychology_weight": 0.199,
+    "psychology_weight": 0.198,
     "psychology_weight_range": [
       0.15,
       0.55
     ],
     "pillar_scores": {
-      "finance": -0.55,
+      "finance": -0.545,
       "economics": 0.18,
-      "psychology": -0.122
+      "psychology": -0.12
     },
     "pillar_components": {
       "finance": {
-        "yield_curve": -0.367,
+        "yield_curve": -0.354,
         "valuation": -0.282,
         "breadth": -1.0
       },
@@ -94,19 +94,19 @@
         "unemployment": 0.05
       },
       "psychology": {
-        "vix": -0.255,
+        "vix": -0.228,
         "put_call": -0.2,
         "aaii_spread": -0.007,
         "consumer_sentiment": -0.957,
-        "hy_oas": 0.167,
+        "hy_oas": 0.159,
         "news_sentiment": 0.113,
         "naaim_exposure": 0.282
       }
     },
     "narrative": [
       "Regime read: Risk-Off (composite score -0.21 on a -1 to +1 scale, 10th percentile of all trading days since 1999). Finance conditions are cautious (-0.55), economic data is supportive (+0.18), and market psychology leans roughly balanced (-0.12), with the economy in an Expansion phase.",
-      "Finance: the yield curve is positively sloped (+0.14pp), the S&P 500 trades at 28.5x earnings against a ~16.5x historical average, and 0 of 5 tracked sectors are positive over the past month \u2014 the classical efficient-market / factor-based baseline this dashboard's behavioral overlay adjusts. Economics: ISM PMI is at 55.4 (expansion), CPI is running 3.7% YoY against a 3.88% Fed funds rate, and unemployment sits at 4.0%. ISM PMI at 55.4 shows expansion, with neither the yield curve nor unemployment flashing late-cycle strain. (standard business-cycle framing \u2014 sentiment reads differently depending on where the cycle stands.)",
-      "Psychology isn't pulling the read away from fundamentals right now \u2014 the fundamentals-only baseline (-0.24) and the full psychology-adjusted composite (-0.21) are essentially the same. Psychology is calm enough that it's only weighted 20% of the final read (vs. a floor of 15% and a ceiling of 55% when conditions get extreme).",
+      "Finance: the yield curve is positively sloped (+0.17pp), the S&P 500 trades at 28.5x earnings against a ~16.5x historical average, and 0 of 5 tracked sectors are positive over the past month \u2014 the classical efficient-market / factor-based baseline this dashboard's behavioral overlay adjusts. Economics: ISM PMI is at 55.4 (expansion), CPI is running 3.7% YoY against a 3.88% Fed funds rate, and unemployment sits at 4.0%. ISM PMI at 55.4 shows expansion, with neither the yield curve nor unemployment flashing late-cycle strain. (standard business-cycle framing \u2014 sentiment reads differently depending on where the cycle stands.)",
+      "Psychology isn't pulling the read away from fundamentals right now \u2014 the fundamentals-only baseline (-0.23) and the full psychology-adjusted composite (-0.21) are essentially the same. Psychology is calm enough that it's only weighted 20% of the final read (vs. a floor of 15% and a ceiling of 55% when conditions get extreme).",
       "No single extreme-positioning signal (herding, loss-aversion-driven hedging, overconfidence, or a Minsky-style extended-calm streak) is flashing right now \u2014 sentiment, hedging demand, and volatility all look within a normal range."
     ]
   },
@@ -205,7 +205,7 @@
   "historical_analogues": [
     {
       "date": "2019-05-30",
-      "distance": 0.075,
+      "distance": 0.07,
       "finance_score": -0.479,
       "economics_score": 0.18,
       "psychology_score": -0.098,
@@ -215,7 +215,7 @@
     },
     {
       "date": "2019-08-05",
-      "distance": 0.077,
+      "distance": 0.072,
       "finance_score": -0.488,
       "economics_score": 0.155,
       "psychology_score": -0.084,
@@ -225,7 +225,7 @@
     },
     {
       "date": "2019-08-07",
-      "distance": 0.08,
+      "distance": 0.078,
       "finance_score": -0.494,
       "economics_score": 0.155,
       "psychology_score": -0.174,
