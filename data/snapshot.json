@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-22T02:32:53.291141+00:00",
+    "last_updated": "2026-12-23T01:01:39.127186+00:00",
     "data_sources": {
       "sp500_pe": "manual_fallback",
       "put_call_ratio": "scraped",
@@ -32,7 +32,7 @@
       "Russell 2000 (IWM)": 1.1
     },
     "sp500_pe": 28.52,
-    "yield_curve_10y_2y": 0.17
+    "yield_curve_10y_2y": 0.16
   },
   "economics": {
     "cpi_yoy": 3.73,
@@ -41,8 +41,8 @@
     "ism_pmi": 55.4
   },
   "psychology": {
-    "vix": 17.0,
-    "put_call_ratio": 0.74,
+    "vix": 17.35,
+    "put_call_ratio": 0.76,
     "aaii_sentiment": {
       "bullish": 39.2,
       "neutral": 20.6,
@@ -50,7 +50,7 @@
       "as_of": "2026-12-16"
     },
     "consumer_sentiment": 51.5,
-    "hy_oas": 3.65,
+    "hy_oas": 3.57,
     "news_sentiment": 0.05,
     "naaim_exposure": 84.02
   },
@@ -60,31 +60,31 @@
   },
   "composite": {
     "regime": "Cautiously Neutral",
-    "score": -0.066,
+    "score": -0.068,
     "score_range": [
       -1,
       1
     ],
-    "percentile": 27.6,
+    "percentile": 27.4,
     "tilt_thresholds": [
       -0.115,
       0.209
     ],
-    "baseline_score": -0.082,
-    "psychology_gap": 0.016,
-    "psychology_weight": 0.158,
+    "baseline_score": -0.083,
+    "psychology_gap": 0.015,
+    "psychology_weight": 0.156,
     "psychology_weight_range": [
       0.15,
       0.55
     ],
     "pillar_scores": {
-      "finance": -0.279,
+      "finance": -0.28,
       "economics": 0.18,
-      "psychology": 0.021
+      "psychology": 0.014
     },
     "pillar_components": {
       "finance": {
-        "yield_curve": -0.354,
+        "yield_curve": -0.358,
         "valuation": -0.282,
         "breadth": -0.2
       },
@@ -94,18 +94,18 @@
         "unemployment": 0.05
       },
       "psychology": {
-        "vix": 0.133,
-        "put_call": 0.467,
+        "vix": 0.115,
+        "put_call": 0.422,
         "aaii_spread": -0.165,
         "consumer_sentiment": -0.857,
-        "hy_oas": 0.196,
+        "hy_oas": 0.208,
         "news_sentiment": 0.091,
         "naaim_exposure": 0.282
       }
     },
     "narrative": [
-      "Regime read: Cautiously Neutral (composite score -0.07 on a -1 to +1 scale, 28th percentile of all trading days since 1999). Finance conditions are cautious (-0.28), economic data is supportive (+0.18), and market psychology leans roughly balanced (+0.02), with the economy in an Expansion phase.",
-      "Finance: the yield curve is positively sloped (+0.17pp), the S&P 500 trades at 28.5x earnings against a ~16.5x historical average, and 2 of 5 tracked sectors are positive over the past month \u2014 the classical efficient-market / factor-based baseline this dashboard's behavioral overlay adjusts. Economics: ISM PMI is at 55.4 (expansion), CPI is running 3.7% YoY against a 3.88% Fed funds rate, and unemployment sits at 4.0%. ISM PMI at 55.4 shows expansion, with neither the yield curve nor unemployment flashing late-cycle strain. (standard business-cycle framing \u2014 sentiment reads differently depending on where the cycle stands.)",
+      "Regime read: Cautiously Neutral (composite score -0.07 on a -1 to +1 scale, 27th percentile of all trading days since 1999). Finance conditions are cautious (-0.28), economic data is supportive (+0.18), and market psychology leans roughly balanced (+0.01), with the economy in an Expansion phase.",
+      "Finance: the yield curve is positively sloped (+0.16pp), the S&P 500 trades at 28.5x earnings against a ~16.5x historical average, and 2 of 5 tracked sectors are positive over the past month \u2014 the classical efficient-market / factor-based baseline this dashboard's behavioral overlay adjusts. Economics: ISM PMI is at 55.4 (expansion), CPI is running 3.7% YoY against a 3.88% Fed funds rate, and unemployment sits at 4.0%. ISM PMI at 55.4 shows expansion, with neither the yield curve nor unemployment flashing late-cycle strain. (standard business-cycle framing \u2014 sentiment reads differently depending on where the cycle stands.)",
       "Psychology isn't pulling the read away from fundamentals right now \u2014 the fundamentals-only baseline (-0.08) and the full psychology-adjusted composite (-0.07) are essentially the same. Psychology is calm enough that it's only weighted 16% of the final read (vs. a floor of 15% and a ceiling of 55% when conditions get extreme).",
       "No single extreme-positioning signal (herding, loss-aversion-driven hedging, overconfidence, or a Minsky-style extended-calm streak) is flashing right now \u2014 sentiment, hedging demand, and volatility all look within a normal range."
     ]
@@ -153,12 +153,12 @@
     {
       "name": "Broad equity risk-on / momentum continuation",
       "indicated": false,
-      "rationale": "Composite (-0.07), breadth, or psychology (+0.02) isn't clearly confirming a Risk-On trend worth chasing right now."
+      "rationale": "Composite (-0.07), breadth, or psychology (+0.01) isn't clearly confirming a Risk-On trend worth chasing right now."
     },
     {
       "name": "Quality / defensive rotation",
       "indicated": true,
-      "rationale": "Composite is cautious (-0.07) and/or valuations are stretched with fear-leaning psychology (+0.02) \u2014 a case for rotating toward quality and defensives."
+      "rationale": "Composite is cautious (-0.07) and/or valuations are stretched with fear-leaning psychology (+0.01) \u2014 a case for rotating toward quality and defensives."
     },
     {
       "name": "Barbell: quality equities + duration",
@@ -205,7 +205,7 @@
   "historical_analogues": [
     {
       "date": "2016-09-20",
-      "distance": 0.04,
+      "distance": 0.044,
       "finance_score": -0.31,
       "economics_score": 0.183,
       "psychology_score": 0.046,
@@ -215,7 +215,7 @@
     },
     {
       "date": "2016-09-16",
-      "distance": 0.041,
+      "distance": 0.046,
       "finance_score": -0.305,
       "economics_score": 0.183,
       "psychology_score": 0.052,
@@ -224,14 +224,14 @@
       "fwd_6m_return": 12.11
     },
     {
-      "date": "2016-10-27",
-      "distance": 0.055,
-      "finance_score": -0.287,
+      "date": "2016-10-28",
+      "distance": 0.059,
+      "finance_score": -0.284,
       "economics_score": 0.179,
-      "psychology_score": 0.076,
-      "fwd_1m_return": 3.43,
-      "fwd_3m_return": 7.37,
-      "fwd_6m_return": 13.12
+      "psychology_score": -0.044,
+      "fwd_1m_return": 3.94,
+      "fwd_3m_return": 7.68,
+      "fwd_6m_return": 13.49
     }
   ]
 }
