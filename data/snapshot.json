@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-25T01:04:36.046848+00:00",
+    "last_updated": "2026-12-26T00:54:23.481185+00:00",
     "data_sources": {
       "sp500_pe": "manual_fallback",
       "put_call_ratio": "scraped",
@@ -14,22 +14,22 @@
   },
   "finance": {
     "sector_returns_1m": {
-      "Tech (XLK)": 7.24,
-      "Financials (XLF)": -1.37,
-      "Energy (XLE)": 1.73,
-      "Healthcare (XLV)": -1.74,
-      "Utilities (XLU)": 0.22
+      "Tech (XLK)": 7.72,
+      "Financials (XLF)": -0.34,
+      "Energy (XLE)": 2.62,
+      "Healthcare (XLV)": -0.8,
+      "Utilities (XLU)": 1.01
     },
     "asset_class_returns_1m": {
-      "Equities (SPY)": 2.81,
-      "Bonds (AGG)": -0.49,
-      "Gold (GLD)": 1.18
+      "Equities (SPY)": 3.62,
+      "Bonds (AGG)": -0.48,
+      "Gold (GLD)": 1.52
     },
     "index_returns_1m": {
-      "S&P 500 (SPY)": 2.81,
-      "Nasdaq 100 (QQQ)": 7.02,
-      "Dow Jones (DIA)": 0.01,
-      "Russell 2000 (IWM)": -0.38
+      "S&P 500 (SPY)": 3.62,
+      "Nasdaq 100 (QQQ)": 7.59,
+      "Dow Jones (DIA)": 0.88,
+      "Russell 2000 (IWM)": 0.11
     },
     "sp500_pe": 28.52,
     "yield_curve_10y_2y": 0.17
@@ -42,7 +42,7 @@
   },
   "psychology": {
     "vix": 14.82,
-    "put_call_ratio": 0.72,
+    "put_call_ratio": 0.61,
     "aaii_sentiment": {
       "bullish": 41.5,
       "neutral": 25.4,
@@ -60,19 +60,19 @@
   },
   "composite": {
     "regime": "Cautiously Neutral",
-    "score": 0.009,
+    "score": 0.017,
     "score_range": [
       -1,
       1
     ],
-    "percentile": 41.0,
+    "percentile": 42.4,
     "tilt_thresholds": [
       -0.115,
       0.209
     ],
     "baseline_score": -0.006,
-    "psychology_gap": 0.015,
-    "psychology_weight": 0.181,
+    "psychology_gap": 0.023,
+    "psychology_weight": 0.195,
     "psychology_weight_range": [
       0.15,
       0.55
@@ -80,7 +80,7 @@
     "pillar_scores": {
       "finance": -0.145,
       "economics": 0.18,
-      "psychology": 0.077
+      "psychology": 0.112
     },
     "pillar_components": {
       "finance": {
@@ -95,7 +95,7 @@
       },
       "psychology": {
         "vix": 0.25,
-        "put_call": 0.511,
+        "put_call": 0.756,
         "aaii_spread": 0.054,
         "consumer_sentiment": -0.857,
         "hy_oas": 0.211,
@@ -104,9 +104,9 @@
       }
     },
     "narrative": [
-      "Regime read: Cautiously Neutral (composite score +0.01 on a -1 to +1 scale, 41th percentile of all trading days since 1999). Finance conditions are roughly balanced (-0.14), economic data is supportive (+0.18), and market psychology leans roughly balanced (+0.08), with the economy in an Expansion phase.",
+      "Regime read: Cautiously Neutral (composite score +0.02 on a -1 to +1 scale, 42th percentile of all trading days since 1999). Finance conditions are roughly balanced (-0.14), economic data is supportive (+0.18), and market psychology leans roughly balanced (+0.11), with the economy in an Expansion phase.",
       "Finance: the yield curve is positively sloped (+0.17pp), the S&P 500 trades at 28.5x earnings against a ~16.5x historical average, and 3 of 5 tracked sectors are positive over the past month \u2014 the classical efficient-market / factor-based baseline this dashboard's behavioral overlay adjusts. Economics: ISM PMI is at 55.4 (expansion), CPI is running 3.7% YoY against a 3.88% Fed funds rate, and unemployment sits at 4.0%. ISM PMI at 55.4 shows expansion, with neither the yield curve nor unemployment flashing late-cycle strain. (standard business-cycle framing \u2014 sentiment reads differently depending on where the cycle stands.)",
-      "Psychology isn't pulling the read away from fundamentals right now \u2014 the fundamentals-only baseline (-0.01) and the full psychology-adjusted composite (+0.01) are essentially the same. Psychology is calm enough that it's only weighted 18% of the final read (vs. a floor of 15% and a ceiling of 55% when conditions get extreme).",
+      "Psychology isn't pulling the read away from fundamentals right now \u2014 the fundamentals-only baseline (-0.01) and the full psychology-adjusted composite (+0.02) are essentially the same. Psychology is calm enough that it's only weighted 20% of the final read (vs. a floor of 15% and a ceiling of 55% when conditions get extreme).",
       "Volatility this low (VIX 14.8) alongside valuations well above their historical average (P/E 28.5 vs. a ~16.5 long-run mean) suggests overconfidence / illusion of control \u2014 positioning priced for calm markets to keep going, with little cushion if that assumption breaks."
     ]
   },
@@ -115,11 +115,11 @@
     "asset_classes": {
       "Equities": {
         "tilt": "Neutral",
-        "rationale": "Composite regime is balanced (+0.01)."
+        "rationale": "Composite regime is balanced (+0.02)."
       },
       "Bonds": {
         "tilt": "Neutral",
-        "rationale": "Composite regime is balanced (+0.01)."
+        "rationale": "Composite regime is balanced (+0.02)."
       },
       "Gold": {
         "tilt": "Overweight",
@@ -129,23 +129,23 @@
     "sectors": {
       "Tech (XLK)": {
         "tilt": "Neutral",
-        "rationale": "Regime is balanced, but this sector has notable positive 1-month momentum (+7.2%)."
+        "rationale": "Regime is balanced, but this sector has notable positive 1-month momentum (+7.7%)."
       },
       "Financials (XLF)": {
         "tilt": "Neutral",
-        "rationale": "Regime is balanced (+0.01) and this sector has no standout momentum (-1.4%)."
+        "rationale": "Regime is balanced (+0.02) and this sector has no standout momentum (-0.3%)."
       },
       "Energy (XLE)": {
         "tilt": "Neutral",
-        "rationale": "Regime is balanced (+0.01) and this sector has no standout momentum (+1.7%)."
+        "rationale": "Regime is balanced (+0.02) and this sector has no standout momentum (+2.6%)."
       },
       "Healthcare (XLV)": {
         "tilt": "Neutral",
-        "rationale": "Regime is balanced (+0.01) and this sector has no standout momentum (-1.7%)."
+        "rationale": "Regime is balanced (+0.02) and this sector has no standout momentum (-0.8%)."
       },
       "Utilities (XLU)": {
         "tilt": "Neutral",
-        "rationale": "Regime is balanced (+0.01) and this sector has no standout momentum (+0.2%)."
+        "rationale": "Regime is balanced (+0.02) and this sector has no standout momentum (+1.0%)."
       }
     }
   },
@@ -153,12 +153,12 @@
     {
       "name": "Broad equity risk-on / momentum continuation",
       "indicated": false,
-      "rationale": "Composite (+0.01), breadth, or psychology (+0.08) isn't clearly confirming a Risk-On trend worth chasing right now."
+      "rationale": "Composite (+0.02), breadth, or psychology (+0.11) isn't clearly confirming a Risk-On trend worth chasing right now."
     },
     {
       "name": "Quality / defensive rotation",
       "indicated": false,
-      "rationale": "Composite (+0.01) and psychology (+0.08) aren't both flashing caution at once \u2014 no strong case for a defensive rotation yet."
+      "rationale": "Composite (+0.02) and psychology (+0.11) aren't both flashing caution at once \u2014 no strong case for a defensive rotation yet."
     },
     {
       "name": "Barbell: quality equities + duration",
@@ -178,7 +178,7 @@
     {
       "name": "Stay neutral on net exposure",
       "indicated": true,
-      "rationale": "The composite regime is genuinely balanced (+0.01) \u2014 no pillar is dominant enough to justify a strong directional tilt on overall market exposure."
+      "rationale": "The composite regime is genuinely balanced (+0.02) \u2014 no pillar is dominant enough to justify a strong directional tilt on overall market exposure."
     }
   ],
   "index_calls": {
@@ -186,26 +186,36 @@
     "indices": {
       "S&P 500 (SPY)": {
         "tilt": "Hold",
-        "rationale": "Composite regime is balanced (+0.01) and this index has no standout momentum (+2.8%). This index is the broad U.S. large-cap benchmark this whole dashboard is already built around."
+        "rationale": "Composite regime is balanced (+0.02), but this index has notable positive 1-month momentum (+3.6%). This index is the broad U.S. large-cap benchmark this whole dashboard is already built around."
       },
       "Nasdaq 100 (QQQ)": {
         "tilt": "Hold",
-        "rationale": "Composite regime is balanced (+0.01), but this index has notable positive 1-month momentum (+7.0%). This index is roughly half-weighted to mega-cap technology, so it tends to amplify both the composite regime and the Tech sector's own momentum."
+        "rationale": "Composite regime is balanced (+0.02), but this index has notable positive 1-month momentum (+7.6%). This index is roughly half-weighted to mega-cap technology, so it tends to amplify both the composite regime and the Tech sector's own momentum."
       },
       "Dow Jones (DIA)": {
         "tilt": "Hold",
-        "rationale": "Composite regime is balanced (+0.01) and this index has no standout momentum (+0.0%). This index is a narrower basket of 30 blue-chip industrials and financials, historically less volatile than the broader market."
+        "rationale": "Composite regime is balanced (+0.02) and this index has no standout momentum (+0.9%). This index is a narrower basket of 30 blue-chip industrials and financials, historically less volatile than the broader market."
       },
       "Russell 2000 (IWM)": {
         "tilt": "Hold",
-        "rationale": "Composite regime is balanced (+0.01) and this index has no standout momentum (-0.4%). This index is small-cap and more sensitive to financing costs and the domestic cycle, so it tends to swing harder with both the regime and real interest rates."
+        "rationale": "Composite regime is balanced (+0.02) and this index has no standout momentum (+0.1%). This index is small-cap and more sensitive to financing costs and the domestic cycle, so it tends to swing harder with both the regime and real interest rates."
       }
     }
   },
   "historical_analogues": [
     {
+      "date": "2016-11-11",
+      "distance": 0.037,
+      "finance_score": -0.114,
+      "economics_score": 0.176,
+      "psychology_score": 0.133,
+      "fwd_1m_return": 5.24,
+      "fwd_3m_return": 8.62,
+      "fwd_6m_return": 12.07
+    },
+    {
       "date": "2016-10-14",
-      "distance": 0.012,
+      "distance": 0.038,
       "finance_score": -0.157,
       "economics_score": 0.179,
       "psychology_score": 0.075,
@@ -214,24 +224,14 @@
       "fwd_6m_return": 10.86
     },
     {
-      "date": "2016-10-26",
-      "distance": 0.038,
-      "finance_score": -0.161,
-      "economics_score": 0.179,
-      "psychology_score": 0.043,
-      "fwd_1m_return": 3.64,
-      "fwd_3m_return": 7.76,
-      "fwd_6m_return": 12.53
-    },
-    {
-      "date": "2016-09-09",
-      "distance": 0.046,
-      "finance_score": -0.179,
-      "economics_score": 0.201,
-      "psychology_score": 0.055,
-      "fwd_1m_return": 1.86,
-      "fwd_3m_return": 6.1,
-      "fwd_6m_return": 12.73
+      "date": "2016-09-12",
+      "distance": 0.048,
+      "finance_score": -0.178,
+      "economics_score": 0.183,
+      "psychology_score": 0.147,
+      "fwd_1m_return": -0.85,
+      "fwd_3m_return": 5.23,
+      "fwd_6m_return": 10.71
     }
   ]
 }

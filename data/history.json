@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-07-19",
-      "composite_score": 0.046,
-      "pillar_scores": {
-        "finance": -0.042,
-        "economics": 0.091,
-        "psychology": 0.118
-      },
-      "vix": 18.77,
-      "sp500_pe": 32.08,
-      "ism_pmi": 53.3,
-      "put_call_ratio": 0.97,
-      "consumer_sentiment": 44.8,
-      "cpi_yoy": 3.46,
-      "unemployment_rate": 4.2,
-      "fed_funds_rate": 3.63
-    },
-    {
       "date": "2026-07-20",
       "composite_score": 0.054,
       "pillar_scores": {
@@ -1936,6 +1919,28 @@
       "sp500_pe": 28.52,
       "ism_pmi": 55.4,
       "put_call_ratio": 0.72,
+      "consumer_sentiment": 51.5,
+      "hy_oas": 3.55,
+      "news_sentiment": 0.05,
+      "naaim_exposure": 84.02,
+      "aaii_spread": 8.299999999999997,
+      "cpi_yoy": 3.73,
+      "unemployment_rate": 4.0,
+      "fed_funds_rate": 3.88
+    },
+    {
+      "date": "2026-12-26",
+      "composite_score": 0.017,
+      "psychology_weight": 0.195,
+      "pillar_scores": {
+        "finance": -0.145,
+        "economics": 0.18,
+        "psychology": 0.112
+      },
+      "vix": 14.82,
+      "sp500_pe": 28.52,
+      "ism_pmi": 55.4,
+      "put_call_ratio": 0.61,
       "consumer_sentiment": 51.5,
       "hy_oas": 3.55,
       "news_sentiment": 0.05,
